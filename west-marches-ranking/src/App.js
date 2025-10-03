@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
-import Ranking from "./Ranking";
-import PanelDM from "./PanelDM";
+import Ranking from "./components/Ranking";
+import PanelDM from "./components/LoginDM";
+import MissionForm  from "./components/MissionForm";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Ranking />} />
         <Route path="/login" element={<PanelDM />} />
+        <Route path="/mission" element={<MissionForm />} />
       </Routes>
     </Router>
   );
