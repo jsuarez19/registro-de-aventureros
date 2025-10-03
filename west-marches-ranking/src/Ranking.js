@@ -14,6 +14,7 @@ export default function Ranking() {
             <th>Nombre</th>
             <th>Nivel</th>
             <th>XP</th>
+            <th>Prestigio</th>
             <th>Facción</th>
           </tr>
         </thead>
@@ -23,6 +24,7 @@ export default function Ranking() {
               <td>{a.Nombre}</td>
               <td>{a.Nivel}</td>
               <td>{a.XP}</td>
+              <td>{a.Prestigio}</td>
               <td>{a.Facción}</td>
             </tr>
           ))}
