@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import Select from "react-select";
 
 const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxr73CYGmYM81kQCvC9dstNEI6bqXe6g-6h2LNLZPWLeFGt5RtiudxWEWPRLJjJIWlmig/exec";
 
@@ -61,20 +62,18 @@ export default function MissionForm({ dmName }) {
 
       <div>
         <label className="block mb-1">Aventureros (máx 5)</label>
-        <select
-          multiple
-          value={selected}
-          onChange={(e) =>
-            setSelected(Array.from(e.target.selectedOptions).map((o) => o.value))
-          }
-          className="border p-2 w-full h-32"
-        >
-          {aventureros.map((a) => (
-            <option key={a.id} value={a.id}>
-              {a.id} - {a.name}
-            </option>
-          ))}
-        </select>
+        <Select
+          isMulti
+          options={aventureros.map((a) => ({ value: a.id, label: `${a.name} (${a.id})` }))}
+          value={aventureros.filter((a) => selected.includes(a.id)).map((a) => ({
+            value: a.id,
+            label: `${a.name} (${a.id})`,
+          }))}
+          onChange={(vals) => setSelected(vals.map((v) => v.value))}
+          placeholder="Selecciona hasta 5 aventureros..."
+          closeMenuOnSelect={false}
+          isOptionDisabled={() => selected.length >= 5}
+        />
       </div>
 
       <div>
