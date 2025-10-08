@@ -12,6 +12,6 @@ https://docs.google.com/spreadsheets/d/e/2PACX-1vR2zyf45t-qufQh5G14L_hnpxpXxV8Ez
 
 # App script
 ## URL
-https://script.google.com/macros/s/AKfycbwYofA2PTbyWWC1c-Ien_UDbh5guHqSyNR-58Y36WDOCWcyRgktpxw3LZtU-o9Ee0E9jg/exec
+https://script.google.com/macros/s/AKfycbzolw-bhknbrZnynYeYsv38BwwXlhpFlD75fhAKw4gOH-zWOtjJcex8_jgV2qlBmD-rvQ/exec
 ## ID
-AKfycbwYofA2PTbyWWC1c-Ien_UDbh5guHqSyNR-58Y36WDOCWcyRgktpxw3LZtU-o9Ee0E9jg
+AKfycbzolw-bhknbrZnynYeYsv38BwwXlhpFlD75fhAKw4gOH-zWOtjJcex8_jgV2qlBmD-rvQ

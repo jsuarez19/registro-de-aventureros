@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 
-const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwYofA2PTbyWWC1c-Ien_UDbh5guHqSyNR-58Y36WDOCWcyRgktpxw3LZtU-o9Ee0E9jg/exec";
+const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxr73CYGmYM81kQCvC9dstNEI6bqXe6g-6h2LNLZPWLeFGt5RtiudxWEWPRLJjJIWlmig/exec";
 
 export default function MissionForm({ dmName }) {
   const [aventureros, setAventureros] = useState([]);
@@ -43,8 +43,11 @@ export default function MissionForm({ dmName }) {
         aventureros: selected,
       },
     };
-    fetch(APP_SCRIPT_URL, {
+    fetch("/macros/s/AKfycbxr73CYGmYM81kQCvC9dstNEI6bqXe6g-6h2LNLZPWLeFGt5RtiudxWEWPRLJjJIWlmig/exec", {
       method: "POST",
+      headers: {
+        "Content-Type": "text/plain;charset=utf-8",
+      },
       body: JSON.stringify(payload),
     })
       .then((r) => r.json())
